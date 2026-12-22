@@ -11,7 +11,7 @@ soundfile==0.14.0
 openai-whisper==20250625
 stable-ts==2.19.1
 # Parallaxe 3D / profondeur : modèle Depth Anything V2 Small téléchargé au 1er usage
-transformers==5.17.0
+transformers==5.25.0
 opencv-python-headless==5.0.0.93
 # Détection de texte dans les cases (RapidOCR) : ses dépendances ici ; RapidOCR lui-même est installé à part par
 # les installateurs avec --no-deps (il exige opencv-python, qui entre en conflit avec opencv-python-headless) :
